@@ -89,7 +89,7 @@ Welcome to the modestpack wiki!
 * `cart_id` references `shopping_carts`
 * `game_id` references `games`
 
-# `tags`
+# `genres`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -98,15 +98,15 @@ Welcome to the modestpack wiki!
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-# `game_tags`
+# `game_genres`
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
-| `tag_id`        | integer       | not null                  | 
+| `genre_id`      | integer       | not null                  | 
 | `game_id`       | integer       | not null                  | 
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-* `tag_id` references `tags`
+* `genre_id` references `genres`
 * `game_id` references `games`

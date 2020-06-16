@@ -12,6 +12,10 @@ Welcome to the modestpack wiki!
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 # games
 
 | **column name**       | **data type** | **details**               |
@@ -32,6 +36,8 @@ Welcome to the modestpack wiki!
 | `created_at`          | datetime      | not null                  |
 | `updated_at`          | datetime      | not null                  |
 
+* index on `title, unique: true`
+
 # charities
 
 | **column name**       | **data type** | **details**               |
@@ -43,16 +49,21 @@ Welcome to the modestpack wiki!
 | `created_at`          | datetime      | not null                  |
 | `updated_at`          | datetime      | not null                  |
 
+* index on `name, unique: true`
+
 # user_libraries
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
-| `owner_id`      | integer       | not null, indexed, unique |
+| `owner_id`      | integer       | not null, unique |
 | `game_id`       | integer       | not null                  |
 | `purchase_date` | datetime      | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
+
+* `owner_id` reference `users`
+* `game_id` reference `games`
 
 # shopping_carts
 
@@ -63,6 +74,8 @@ Welcome to the modestpack wiki!
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
+* `user_id` references `users`
+
 # shopping_carts_games
 
 | **column name** | **data type** | **details**               |
@@ -72,6 +85,9 @@ Welcome to the modestpack wiki!
 | `game_id`       | integer       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
+
+* `cart_id` references `shopping_carts`
+* `game_id` references `games`
 
 # tags
 
@@ -92,4 +108,5 @@ Welcome to the modestpack wiki!
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-* foreign keys: tag_id-tags table; game_id-games table
+* `tag_id` references `tags`
+* `game_id` references `games`

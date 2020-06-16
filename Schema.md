@@ -1,6 +1,6 @@
 Welcome to the modestpack wiki!
 
-# **`users`**
+## **`users`**
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
@@ -16,7 +16,7 @@ Welcome to the modestpack wiki!
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# **`games`**
+## **`games`**
 
 | **column name**       | **data type** | **details**               |
 |-----------------------|---------------|---------------------------|
@@ -38,7 +38,7 @@ Welcome to the modestpack wiki!
 
 * index on `title, unique: true`
 
-# **`charities`**
+## **`charities`**
 
 | **column name**       | **data type** | **details**               |
 |-----------------------|---------------|---------------------------|
@@ -51,7 +51,7 @@ Welcome to the modestpack wiki!
 
 * index on `name, unique: true`
 
-# **`user_libraries`**
+## **`user_libraries`**
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -65,7 +65,7 @@ Welcome to the modestpack wiki!
 * `owner_id` reference `users`
 * `game_id` reference `games`
 
-# **`shopping_carts`**
+## **`shopping_carts`**
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -76,7 +76,7 @@ Welcome to the modestpack wiki!
 
 * `user_id` references `users`
 
-# **`shopping_carts_games`**
+## **`shopping_carts_games`**
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -89,7 +89,7 @@ Welcome to the modestpack wiki!
 * `cart_id` references `shopping_carts`
 * `game_id` references `games`
 
-# **`genres`**
+## **`genres`**
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -98,7 +98,7 @@ Welcome to the modestpack wiki!
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-# **`game_genres`**
+## **`game_genres`**
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|

@@ -22,13 +22,13 @@
                 ratings: 'M',
                 ratings list: ['blood & gore', 'gun violence' ]
                 desc: (text),
-                genreIds: [4, 14, 23]
+                genreIds: [3, 1, 4]
              }
         },
         genre: {
             3: {
                id: 3,
-               gameIds: [6, 8, 19, 26]
+               gameIds: [6, 8, 1, 2]
             }
         }
         charity: {
@@ -47,7 +47,7 @@
         },
         shoppingCart: {
                1: {
-                gameIdsInCart: [3, 5, 9]
+                gameIdsInCart: [2, 5, 7]
                }
         },
     },

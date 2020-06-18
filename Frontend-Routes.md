@@ -4,18 +4,19 @@ Our components are organized as follows:
 
 *Root
   *App
-    *Navigation
+    *NavBar
     *main component
     *Footer
 These will be the main components:
 
 * /
   * GameIndex
-* /newuser
-  * NewUser&Login
+  * packIndex
+* /signup
+  * sessionForm
 * /login
-  * NewUser&Login
-* /game/:gameI'd
+  * sessionForm
+* /game/:id
   * GamePurchase
-* /users/:userID
+* /users/:id
   * userLibrary

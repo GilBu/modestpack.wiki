@@ -1,4 +1,4 @@
-# Frontend Routes
+## Frontend Routes
 
 Our components are organized as follows:
 
@@ -10,13 +10,13 @@ Our components are organized as follows:
 These will be the main components:
 
 * /
-  * GameIndex
-  * packIndex
-* /signup
-  * sessionForm
-* /login
-  * sessionForm
-* /game/:id
-  * GamePurchase
-* /users/:id
-  * userLibrary
+  * `GameIndex`
+  * `packIndex`
+* `/signup`
+  * `sessionForm`
+* `/login`
+  * `sessionForm`
+* `/game/:id`
+  * `GamePurchase`
+* `/users/:id`
+  * `userLibrary`

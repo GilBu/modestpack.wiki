@@ -6,7 +6,7 @@
         username: 'digi',
         email: digi@mail.com
         wallet: 2349,
-        }
+      },
     },
     games: {
       1: {
@@ -23,32 +23,32 @@
         ratings list: ['blood & gore', 'gun violence' ],
         desc: (text),
         genreIds: [3, 1, 4]
-      }
+      },
     },
     genre: {
       3: {
         id: 3,
         gameIds: [6, 8, 1, 2]
-      }
-    }
+      },
+    },
     charity: {
       1: {
         id: 1
         name: Children's Hospital,
         link: 'childrenshospital.com'
-      }
+      },
     },   
     userLibraries: {
       1: {
         ownerId: 1,
         gameId: 1,
         purchaseDate: '12/1/07 12:13pm',
-      }
+      },
     },
     shoppingCart: {
       1: {
         gameIdsInCart: [2, 5, 7]
-      }
+      },
     },
     ui: {
       loading: true/false
@@ -59,5 +59,5 @@
     errors: {
       sessionErrors: ['invalid password'],
       shoppingErrors: ['insufficient funds'],
-    }
+    },
 }

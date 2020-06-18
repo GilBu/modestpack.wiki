@@ -2,14 +2,14 @@
 
 Our components are organized as follows:
 
-*Root
-  *App
-    *NavBar
-    *main component
-    *Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `main component`
+    * `Footer`
 These will be the main components:
 
-* /
+* `/`
   * `GameIndex`
   * `packIndex`
 * `/signup`

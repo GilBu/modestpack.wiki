@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     users: {
@@ -61,3 +62,4 @@
       shoppingErrors: ['insufficient funds'],
     },
 }
+```

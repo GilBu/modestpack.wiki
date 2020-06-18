@@ -7,6 +7,7 @@ Our components are organized as follows:
     * `NavBar`
     * `main component`
     * `Footer`
+
 These will be the main components:
 
 * `/`

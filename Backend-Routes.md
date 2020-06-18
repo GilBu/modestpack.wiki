@@ -4,9 +4,9 @@
 
 ##API Endpoints
 ###users
-*`POST /api/users` - create new user
-*`GET /api/users/:id` - retrieve information about user - wallet, game library
-*`PATCH /api/users/:id` - give game key to user
+* `POST /api/users` - create new user
+* `GET /api/users/:id` - retrieve information about user - wallet, game library
+* `PATCH /api/users/:id` - give game key to user
 
 ###session
 *`POST /api/session` - log in

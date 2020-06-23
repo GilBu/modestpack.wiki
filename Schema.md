@@ -23,7 +23,7 @@ Welcome to the modestpack wiki!
 | `id`                  | integer       | not null, primary key     |
 | `title`               | string        | not null, indexed, unique |
 | `price`               | integer       | not null                  |
-| `description`         | string        | not null                  |
+| `description`         | text          | not null                  |
 | `sale`                | integer       | not null                  |
 | `platform`            | array         | not null                  |
 | `operating system`    | string        | not null                  |
@@ -37,19 +37,12 @@ Welcome to the modestpack wiki!
 | `updated_at`          | datetime      | not null                  |
 
 * index on `title, unique: true`
-
-## **`charities`**
-
-| **column name**       | **data type** | **details**               |
-|-----------------------|---------------|---------------------------|
-| `id`                  | integer       | not null, primary key     |
-| `name`                | string        | not null, indexed, unique |
-| `link`                | string        | not null                  |
-| `description`         | string        | not null                  |
-| `created_at`          | datetime      | not null                  |
-| `updated_at`          | datetime      | not null                  |
-
-* index on `name, unique: true`
+* index on `price`
+* index on `platform`
+* index on `operating system`
+* index on `developer`
+* index on `publisher`
+* index on `ratings`
 
 ## **`user_libraries`**
 
@@ -71,6 +64,7 @@ Welcome to the modestpack wiki!
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `user_id`       | integer       | not null                  |
+| `fulfilled`     | boolean       | not null                  |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 

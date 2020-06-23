@@ -1,5 +1,4 @@
 ## 1. Hosting on Heroku (06/22/2020, 1 day)
-
 ## 2. New account signup, User login, User log out, Demo user login (06/23/2020, 1.5 days)
 
 * Users can sign up, log in, log out

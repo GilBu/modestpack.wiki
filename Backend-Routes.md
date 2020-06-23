@@ -16,9 +16,6 @@
 * `GET /api/games` - get list of all games
 * `GET /api/games/:id` - get information on specific game
 
-### charities
-* `GET /api/charities` - get all charities
-
 ### shopping_carts
 * `POST /api/shopping_carts` - create new shopping cart
 * `DELETE /api/shopping_carts` - delete shopping cart, get id of cart from current user

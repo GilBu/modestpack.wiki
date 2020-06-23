@@ -22,8 +22,18 @@
 
 * A user can view his/her purchased games list from the profile page
 
-## 4. Search (06/26/2020, 1.5 day)
+## 4. Shopping Cart (06/24/2020, 2.5 days)
+
+* Logged in users can add games to their shopping cart
+
+* Logged in users can view their shopping cart page, add, and delete games from shopping cart
+
+## 5. Search (06/26/2020, 1.5 day)
 
 * Users can search for games by inputting partial title keyword from the homepage, then direct users to discover page
 
-## 5. Production README (06/28/2020, 0.5 days)
+## 6. User Profile/Library (06/26/2020, 1.5 day)
+
+* Logged-in users can view their purchased games from the profile page (template) (url: games/user_id/index)
+
+## 7. Production README (06/28/2020, 0.5 days)

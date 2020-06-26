@@ -25,7 +25,7 @@
                 desc: (text)
             },
         },
-        game_genres: {
+        gameGenres: {
             3: {
                 id: 3,
                 game_id: 8,

@@ -1,6 +1,6 @@
 Welcome to the modestpack wiki!
 
-[Link to Modest Pack](http://www.humblebundle.com)
+[Link to Modest Pack](https://modest-pack.herokuapp.com/)
 
 Links:
 
